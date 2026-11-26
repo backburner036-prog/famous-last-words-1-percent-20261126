@@ -21,6 +21,8 @@ Delete "briefly, at 2 percent" and the line is just a sad phone; that
 tail is the joke, not decoration. 119 characters, under the 199 cap.
 """
 
+# The 119-char line stays well under the 199-char cap, so nothing is cut off.
+# Low-power mode is the premise: the phone's voice fades as its battery does.
 from pathlib import Path
 
 TEXT = "I have switched to low-power mode, which is just me whispering now. Tell the charger I loved it, briefly, at 2 percent."
